@@ -1,0 +1,172 @@
+/* /assets/css/admin-style.css (Versi Brutalism) */
+
+:root {
+    --primary-color: #369169; /* Hijau UNPER */
+    --dark-color: #1a1a1a;
+    --light-color: #ffffff;
+    --offset-shadow: 8px 8px 0px var(--primary-color);
+}
+
+body {
+    font-family: 'Poppins';
+    margin: 0;
+    padding: 0;
+    background-color: #f0f2f5;
+    color: var(--dark-color);
+}
+
+
+h1, h2, h3, h4, h5, h6, th, .brutal-alert {
+    font-family: 'Space Mono', monospace;
+}
+
+/* Header & Navigasi */
+header {
+    background-color: var(--light-color);
+    padding: 20px 40px;
+    border-bottom: 3px solid var(--dark-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-family: 'Space Mono', monospace;
+    margin: 0;
+    font-size: 24px;
+    color: var(--dark-color);
+}
+
+nav ul { margin: 0; padding: 0; list-style: none; display: flex; }
+nav li { margin-left: 10px; }
+nav a {
+    text-decoration: none;
+    color: var(--dark-color);
+    font-weight: 600;
+    padding: 8px 16px;
+    border: 2px solid var(--dark-color);
+    transition: all 0.2s ease-in-out;
+}
+nav a:hover, .nav-active {
+    background-color: var(--dark-color);
+    color: var(--light-color);
+    box-shadow: 4px 4px 0px var(--primary-color);
+}
+
+/* Konten Utama */
+main {
+    padding: 40px;
+}
+
+/* Card Style (Kunci dari tema Brutalism) */
+.card {
+    background-color: var(--light-color);
+    border: 3px solid var(--dark-color);
+    padding: 20px 30px;
+    margin-top: 20px;
+    box-shadow: var(--offset-shadow);
+    transition: box-shadow 0.2s ease-in-out;
+}
+.card:hover {
+    box-shadow: 10px 10px 0px var(--primary-color);
+}
+
+main h2 {
+    font-family: 'Space Mono', monospace;
+    font-size: 28px;
+    margin-top: 0;
+    border-bottom: 3px solid var(--dark-color);
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+/* Tabel */
+.table-container { margin-top: 20px; border: 3px solid var(--dark-color); }
+table { width: 100%; border-collapse: collapse; }
+th, td { border: 2px solid var(--dark-color); padding: 12px; text-align: left; }
+th { background-color: var(--primary-color); color: var(--light-color); font-family: 'Space Mono', monospace; }
+
+/* Tombol (Button) */
+.btn {
+    text-decoration: none;
+    color: var(--dark-color);
+    background-color: var(--light-color);
+    padding: 10px 15px;
+    border: 2px solid var(--dark-color);
+    font-weight: 600;
+    box-shadow: 4px 4px 0px var(--dark-color);
+    transition: all 0.1s ease-in-out;
+    display: inline-block;
+    margin-right: 5px; margin-bottom: 5px;
+}
+.btn:hover {
+    box-shadow: 2px 2px 0px var(--dark-color);
+    transform: translate(2px, 2px);
+    color: var(--dark-color);
+}
+.btn-tambah { background-color: var(--primary-color); color: var(--light-color); box-shadow: 4px 4px 0px var(--dark-color); }
+.btn-tambah:hover { box-shadow: 2px 2px 0px var(--dark-color); }
+
+/* Form */
+.form-group { margin-bottom: 20px; }
+label { display: block; margin-bottom: 8px; font-weight: 600; }
+input[type="text"], input[type="password"], select, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid var(--dark-color);
+    box-sizing: border-box;
+    font-size: 16px;
+}
+input:focus, select:focus, textarea:focus {
+    outline: 2px solid var(--primary-color);
+}
+
+/* /assets/css/admin-style.css (Tambahan untuk Tombol Logout) */
+
+/* Targetkan link navigasi yang href-nya mengandung kata 'logout.php' */
+nav a[href*="logout.php"] {
+    background-color: #dc3545; /* Warna merah */
+    color: var(--light-color); /* Teks putih */
+    border-color: var(--dark-color);
+    box-shadow: 4px 4px 0px var(--dark-color);
+}
+
+nav a[href*="logout.php"]:hover {
+    background-color: #c82333; /* Warna merah lebih gelap saat di-hover */
+    box-shadow: 2px 2px 0px var(--dark-color);
+}
+
+/* /assets/css/admin-style.css (Tambahan untuk Halaman Login) */
+
+.login-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f2f5;
+}
+
+.login-card {
+    width: 400px;
+}
+
+/* /assets/css/admin-style.css (Tambahan untuk Notifikasi Brutalism) */
+
+.brutal-alert {
+    border: 3px solid var(--dark-color);
+    padding: 15px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: 600;
+    font-family: 'Space Mono', monospace;
+}
+
+.alert-error {
+    background-color: #ffdddd;
+    color: #721c24;
+}
+
+.alert-success {
+    background-color: #d4edda;
+    color: #155724;
+}
